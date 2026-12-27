@@ -1,5 +1,8 @@
 # كرة السلة الأولمبية — كتب النتائج الرسمية: ريو ٢٠١٦ وطوكيو ٢٠٢٠
 
+**أسئلة يجيبها:** أي المنتخبات تحسّنت بين الدورتين؟ وهل يطابق الكتاب أطلس FIBA؟
+**Questions it answers:** Which teams improved between the two Games, and do the books agree with the FIBA atlas?
+
 > **البيانات غير مضمّنة في هذا المستودع** — ترخيص المصدر لا يسمح بإعادة توزيع البيانات. الكود وسكربتات البناء والتحليلات موجودة كاملة، وطريقة تنزيل البيانات من المصدر مشروحة في قسم تحديث البيانات أدناه.
 > **The data is not included in this repository** — the source licence does not permit redistribution. The code, build scripts and analyses are complete; how to fetch the data yourself is described in the data-refresh section below.
 
@@ -52,3 +55,17 @@ One offline analysis app built on the two official results books published by th
 **Verification**: an independent script sharing no code with the app reads the PDFs by a different path (pdftotext), recomputes 43 figures and finds every one of them in what the rendered page actually prints in headless Chrome (43/43). A click-through test of every screen, section, control and analysis in both languages: 0 JavaScript errors, 0 network requests. External comparison: 64/64 men's games match the FIBA atlas score exactly.
 
 **Rights**: the source publishes no open licence. The rights line printed on both books is "Published with the permission of the International Olympic Committee", which is not a reuse licence. This app is a personal analysis tool that credits every figure to the book and does not redistribute the data as a standalone product. Check the terms yourself before any use outside this context.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 build/build_app.py` بعد تنزيل الكتابين من مصدرهما.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 build/build_app.py` to run after fetching the two books from the source.
