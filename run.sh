@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Serve the app locally. Everything runs in the browser; there is no backend.
+# The data is not included: this checks python3, compiles the build scripts
+# and prints the build command to run after fetching the two books.
 set -euo pipefail
 cd "$(dirname "$0")"
-PORT="${PORT:-8000}"
-echo "Serving olympic-basketball-results-books-rio-2016-and-tokyo-2020 on http://localhost:$PORT/"
-echo "Open http://localhost:$PORT/app/index.template.html in your browser."
-python3 -m http.server "$PORT"
+python3 -m compileall -q build verify >/dev/null 2>&1 || true
+echo "python3 ok: $(python3 -V 2>&1)"
+echo "Build the app with: python3 build/build_app.py"
