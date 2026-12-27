@@ -1,0 +1,3410 @@
+[
+ {
+  "book": "rio2016",
+  "page": 8,
+  "gender": "W",
+  "team": "AUS",
+  "team_name": "Australia",
+  "players": [
+   {
+    "no": 4,
+    "name": "LAVEY Tessa",
+    "pos": "PG",
+    "height": "1.72/ 5'8\"",
+    "dob": "29 MAR 1993",
+    "age": 23,
+    "club": "Perth Lynx (AUS), WNBL",
+    "int_games": 19
+   },
+   {
+    "no": 5,
+    "name": "MITCHELL Leilani",
+    "pos": "PG",
+    "height": "1.65/ 5'5\"",
+    "dob": "15 JUN 1985",
+    "age": 31,
+    "club": "Free Agent",
+    "int_games": 6
+   },
+   {
+    "no": 6,
+    "name": "TALBOT Stephanie",
+    "pos": "SG",
+    "height": "1.86/ 6'1\"",
+    "dob": "15 JUN 1994",
+    "age": 22,
+    "club": "Free Agent",
+    "int_games": 25
+   },
+   {
+    "no": 7,
+    "name": "TAYLOR Penny",
+    "pos": "F",
+    "height": "1.85/ 6'1\"",
+    "dob": "24 MAY 1981",
+    "age": 35,
+    "club": "Phoenix Mercury (USA), WNBA",
+    "int_games": 61
+   },
+   {
+    "no": 8,
+    "name": "CAMBAGE Elizabeth",
+    "pos": "C",
+    "height": "2.03/ 6'8\"",
+    "dob": "18 AUG 1991",
+    "age": 24,
+    "club": "Free Agent",
+    "int_games": 28
+   },
+   {
+    "no": 9,
+    "name": "BURTON Natalie",
+    "pos": "F",
+    "height": "1.94/ 6'4\"",
+    "dob": "23 MAR 1989",
+    "age": 27,
+    "club": "Perth Lynx (AUS), WNBL",
+    "int_games": 10
+   },
+   {
+    "no": 10,
+    "name": "JARRY Rachel",
+    "pos": "SF",
+    "height": "1.86/ 6'1\"",
+    "dob": "6 DEC 1991",
+    "age": 24,
+    "club": "Lattes Montpellier (FRA), LFB",
+    "int_games": 25
+   },
+   {
+    "no": 11,
+    "name": "HODGES Laura",
+    "pos": "F",
+    "height": "1.91/ 6'3\"",
+    "dob": "13 DEC 1983",
+    "age": 32,
+    "club": "Tango Bourges Basket (FRA), LFB",
+    "int_games": 75
+   },
+   {
+    "no": 12,
+    "name": "EBZERY Katie Rae",
+    "pos": "SG",
+    "height": "1.77/ 5'10\"",
+    "dob": "8 JAN 1990",
+    "age": 26,
+    "club": "Dynamo Moscow (RUS), PBL",
+    "int_games": 11
+   },
+   {
+    "no": 13,
+    "name": "PHILLIPS Erin",
+    "pos": "SG",
+    "height": "1.73/ 5'8\"",
+    "dob": "19 MAY 1985",
+    "age": 31,
+    "club": "Dallas Wings (USA), WNBA",
+    "int_games": 34
+   },
+   {
+    "no": 14,
+    "name": "TOLO Marianna (C)",
+    "pos": "C",
+    "height": "1.96/ 6'5\"",
+    "dob": "2 JUL 1989",
+    "age": 27,
+    "club": "Canberra Capitals (AUS), WNBL",
+    "int_games": 34
+   },
+   {
+    "no": 15,
+    "name": "GEORGE Cayla",
+    "pos": "F",
+    "height": "1.92/ 6'4\"",
+    "dob": "1 MAY 1989",
+    "age": 27,
+    "club": "UNIQA Sopron (HUN), A Division",
+    "int_games": 25
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.85/",
+    "6'1\""
+   ],
+   "age": [
+    "27.4"
+   ],
+   "int": [
+    "29.4"
+   ]
+  },
+  "coach": "JOYCE Brendan"
+ },
+ {
+  "book": "rio2016",
+  "page": 9,
+  "gender": "W",
+  "team": "BLR",
+  "team_name": "Belarus",
+  "players": [
+   {
+    "no": 4,
+    "name": "PAPOVA Maryia",
+    "pos": "F",
+    "height": "1.89/ 6'2\"",
+    "dob": "13 JUL 1994",
+    "age": 22,
+    "club": "Galatasaray (TUR), KBSL",
+    "int_games": 107
+   },
+   {
+    "no": 5,
+    "name": "TARASAVA Aliaksandra",
+    "pos": "PG",
+    "height": "1.70/ 5'7\"",
+    "dob": "23 JUN 1988",
+    "age": 28,
+    "club": "TSV 1880 Wasserburg (GER), DBBL",
+    "int_games": 90
+   },
+   {
+    "no": 6,
+    "name": "SNYTSINA Katsiaryna",
+    "pos": "SF",
+    "height": "1.88/ 6'2\"",
+    "dob": "2 SEP 1985",
+    "age": 30,
+    "club": "Hatay BSB (TUR), KBSL",
+    "int_games": 86
+   },
+   {
+    "no": 8,
+    "name": "LIKHTAROVICH Tatsiana",
+    "pos": "SG",
+    "height": "1.80/ 5'11\"",
+    "dob": "29 MAR 1988",
+    "age": 28,
+    "club": "Aluinvent DVTK (HUN), ADIV",
+    "int_games": 112
+   },
+   {
+    "no": 9,
+    "name": "ZIUZKOVA Volha",
+    "pos": "PG",
+    "height": "1.71/ 5'7\"",
+    "dob": "14 JUN 1983",
+    "age": 33,
+    "club": "BK Tsmoki-Minsk (BLR), PL",
+    "int_games": 40
+   },
+   {
+    "no": 10,
+    "name": "VERAMEYENKA Anastasiya",
+    "pos": "C",
+    "height": "1.92/ 6'4\"",
+    "dob": "10 JUL 1987",
+    "age": 29,
+    "club": "Fenerbahce (TUR), KBSL",
+    "int_games": 146
+   },
+   {
+    "no": 11,
+    "name": "LEUCHANKA Yelena",
+    "pos": "C",
+    "height": "1.95/ 6'5\"",
+    "dob": "30 APR 1983",
+    "age": 33,
+    "club": "Guangdong Dolphins (CHN), WCBA",
+    "int_games": 100
+   },
+   {
+    "no": 12,
+    "name": "HARDING Lindsey",
+    "pos": "G",
+    "height": "1.73/ 5'8\"",
+    "dob": "12 JUN 1984",
+    "age": 32,
+    "club": "Phoenix Mercury (USA), WNBA",
+    "int_games": 18
+   },
+   {
+    "no": 13,
+    "name": "TROINA Tatyana",
+    "pos": "F",
+    "height": "1.88/ 6'2\"",
+    "dob": "30 JUN 1981",
+    "age": 35,
+    "club": "Basket 90 Gdynia (BLR), BLK",
+    "int_games": 98
+   },
+   {
+    "no": 14,
+    "name": "TRAFIMAVA Nataliya (C)",
+    "pos": "F",
+    "height": "1.84/ 6'0\"",
+    "dob": "16 JUN 1979",
+    "age": 37,
+    "club": "BK Gorizont Minsk (BLR), PL",
+    "int_games": 115
+   },
+   {
+    "no": 18,
+    "name": "FILONCHYK Maryia",
+    "pos": "PF",
+    "height": "1.89/ 6'2\"",
+    "dob": "10 JAN 1992",
+    "age": 24,
+    "club": "SBK Olimpia Grodno (BLR), PL",
+    "int_games": 81
+   },
+   {
+    "no": 41,
+    "name": "RYTSIKAVA Yuliya",
+    "pos": "SG",
+    "height": "1.80/ 5'11\"",
+    "dob": "8 SEP 1986",
+    "age": 29,
+    "club": "BK Gorizont Minsk (BLR), PL",
+    "int_games": 82
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.83/",
+    "6'0\""
+   ],
+   "age": [
+    "30.0"
+   ],
+   "int": [
+    "89.6"
+   ]
+  },
+  "coach": "BUYALSKI Anatoli"
+ },
+ {
+  "book": "rio2016",
+  "page": 10,
+  "gender": "W",
+  "team": "BRA",
+  "team_name": "Brazil",
+  "players": [
+   {
+    "no": 4,
+    "name": "MOISES Adriana",
+    "pos": "PG",
+    "height": "1.70/ 5'7\"",
+    "dob": "6 DEC 1978",
+    "age": 37,
+    "club": "Uninassau America Recife (BRA), LBF",
+    "int_games": 97
+   },
+   {
+    "no": 5,
+    "name": "PAIXAO Taina",
+    "pos": "PG",
+    "height": "1.71/ 5'7\"",
+    "dob": "29 NOV 1991",
+    "age": 24,
+    "club": "Uninassau America Recife (BRA), LBF",
+    "int_games": 66
+   },
+   {
+    "no": 6,
+    "name": "RODRIGUES Joice",
+    "pos": "PG",
+    "height": "1.68/ 5'6\"",
+    "dob": "6 SEP 1986",
+    "age": 29,
+    "club": "Corinthians/Pague Menos/Americana (BRA), LBF",
+    "int_games": 29
+   },
+   {
+    "no": 7,
+    "name": "MARCAL Palmira",
+    "pos": "SG",
+    "height": "1.74/ 5'9\"",
+    "dob": "20 MAY 1984",
+    "age": 32,
+    "club": "Sampaio Correa (BRA), LBF",
+    "int_games": 45
+   },
+   {
+    "no": 8,
+    "name": "CASTRO Iziane (C)",
+    "pos": "SG",
+    "height": "1.81/ 5'11\"",
+    "dob": "13 MAR 1982",
+    "age": 34,
+    "club": "Sampaio Correa (BRA), LBF",
+    "int_games": 74
+   },
+   {
+    "no": 9,
+    "name": "MACEDO Isabela",
+    "pos": "SG",
+    "height": "1.79/ 5'10\"",
+    "dob": "23 JAN 1994",
+    "age": 22,
+    "club": "Sampaio Correa (BRA), LBF",
+    "int_games": 60
+   },
+   {
+    "no": 10,
+    "name": "PACHECO Tatiane",
+    "pos": "SG",
+    "height": "1.81/ 5'11\"",
+    "dob": "16 OCT 1990",
+    "age": 25,
+    "club": "Uninassau America Recife (BRA), LBF",
+    "int_games": 50
+   },
+   {
+    "no": 11,
+    "name": "SANTOS Clarissa",
+    "pos": "PF",
+    "height": "1.83/ 6'0\"",
+    "dob": "10 MAR 1988",
+    "age": 28,
+    "club": "Chicago Sky (USA), WNBA",
+    "int_games": 52
+   },
+   {
+    "no": 12,
+    "name": "DANTAS Damiris",
+    "pos": "SF",
+    "height": "1.90/ 6'3\"",
+    "dob": "17 NOV 1992",
+    "age": 23,
+    "club": "Corinthians/Pague Menos/Americana (BRA), LBF",
+    "int_games": 67
+   },
+   {
+    "no": 13,
+    "name": "COLHADO Nadia",
+    "pos": "C",
+    "height": "1.94/ 6'4\"",
+    "dob": "25 FEB 1989",
+    "age": 27,
+    "club": "Sampaio Correa (BRA), LBF",
+    "int_games": 60
+   },
+   {
+    "no": 14,
+    "name": "SOUZA Erika",
+    "pos": "C",
+    "height": "1.97/ 6'6\"",
+    "dob": "9 MAR 1982",
+    "age": 34,
+    "club": "Chicago Sky (USA), WNBA",
+    "int_games": 84
+   },
+   {
+    "no": 15,
+    "name": "SANTOS Kelly",
+    "pos": "C",
+    "height": "1.92/ 6'4\"",
+    "dob": "10 NOV 1979",
+    "age": 36,
+    "club": "Uninassau America Recife (BRA), LBF",
+    "int_games": 106
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.82/",
+    "6'0\""
+   ],
+   "age": [
+    "29.3"
+   ],
+   "int": [
+    "65.8"
+   ]
+  },
+  "coach": "BARBOSA Antonio Carlos"
+ },
+ {
+  "book": "rio2016",
+  "page": 11,
+  "gender": "W",
+  "team": "CAN",
+  "team_name": "Canada",
+  "players": [
+   {
+    "no": 4,
+    "name": "LANGLOIS Miah-Marie",
+    "pos": "PG",
+    "height": "1.72/ 5'8\"",
+    "dob": "21 SEP 1991",
+    "age": 24,
+    "club": "Enisey Krasnoyarski (RUS), Russia",
+    "int_games": 18
+   },
+   {
+    "no": 5,
+    "name": "NURSE Kia",
+    "pos": "G",
+    "height": "1.82/ 6'0\"",
+    "dob": "22 FEB 1996",
+    "age": 20,
+    "club": "University of Connecticut (USA), NCAA",
+    "int_games": 37
+   },
+   {
+    "no": 6,
+    "name": "THORBURN Shona",
+    "pos": "PG",
+    "height": "1.75/ 5'9\"",
+    "dob": "7 AUG 1982",
+    "age": 33,
+    "club": "Nantes Reze (FRA), LFB",
+    "int_games": 45
+   },
+   {
+    "no": 7,
+    "name": "RAINCOCK-EKUNWE Nayo",
+    "pos": "F",
+    "height": "1.87/ 6'2\"",
+    "dob": "29 AUG 1991",
+    "age": 24,
+    "club": "Bendigo Spirit (AUS), WNBL",
+    "int_games": 11
+   },
+   {
+    "no": 8,
+    "name": "GAUCHER Kim (C)",
+    "pos": "G",
+    "height": "1.85/ 6'1\"",
+    "dob": "7 MAY 1984",
+    "age": 32,
+    "club": "Mondeville (FRA), LFB",
+    "int_games": 77
+   },
+   {
+    "no": 9,
+    "name": "AYIM Miranda",
+    "pos": "PF",
+    "height": "1.90/ 6'3\"",
+    "dob": "6 MAY 1988",
+    "age": 28,
+    "club": "Basket Landes (FRA), LFB",
+    "int_games": 62
+   },
+   {
+    "no": 10,
+    "name": "FIELDS Nirra",
+    "pos": "SG",
+    "height": "1.70/ 5'7\"",
+    "dob": "3 DEC 1993",
+    "age": 22,
+    "club": "Phoenix Mercury (USA), WNBA",
+    "int_games": 39
+   },
+   {
+    "no": 11,
+    "name": "ACHONWA Natalie",
+    "pos": "C",
+    "height": "1.90/ 6'3\"",
+    "dob": "22 NOV 1992",
+    "age": 23,
+    "club": "Indiana Fever (USA), WNBA",
+    "int_games": 55
+   },
+   {
+    "no": 12,
+    "name": "MURPHY Lizanne",
+    "pos": "SF",
+    "height": "1.85/ 6'1\"",
+    "dob": "15 MAR 1984",
+    "age": 32,
+    "club": "Angers (FRA), LFB",
+    "int_games": 59
+   },
+   {
+    "no": 13,
+    "name": "TATHAM Tamara",
+    "pos": "F",
+    "height": "1.85/ 6'1\"",
+    "dob": "19 AUG 1985",
+    "age": 30,
+    "club": "Dynamo-Guvd Novsibirsk (RUS), Russia",
+    "int_games": 64
+   },
+   {
+    "no": 14,
+    "name": "PLOUFFE Katherine",
+    "pos": "PF",
+    "height": "1.90/ 6'3\"",
+    "dob": "15 SEP 1992",
+    "age": 23,
+    "club": "Nantes Reze Basket (FRA), LFB",
+    "int_games": 32
+   },
+   {
+    "no": 15,
+    "name": "PLOUFFE Michelle",
+    "pos": "F",
+    "height": "1.90/ 6'3\"",
+    "dob": "15 SEP 1992",
+    "age": 23,
+    "club": "Mondeville (FRA), LFB",
+    "int_games": 52
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.83/",
+    "6'0\""
+   ],
+   "age": [
+    "26.2"
+   ],
+   "int": [
+    "45.9"
+   ]
+  },
+  "coach": "THOMAIDIS Lisa"
+ },
+ {
+  "book": "rio2016",
+  "page": 12,
+  "gender": "W",
+  "team": "CHN",
+  "team_name": "People's Republic of China",
+  "players": [
+   {
+    "no": 4,
+    "name": "ZHAO Zhifang",
+    "pos": "G",
+    "height": "1.68/ 5'6\"",
+    "dob": "11 AUG 1994",
+    "age": 21,
+    "club": "Tianjin University (CHN)",
+    "int_games": 3
+   },
+   {
+    "no": 5,
+    "name": "CHEN Xiaojia",
+    "pos": "G",
+    "height": "1.82/ 6'0\"",
+    "dob": "2 APR 1988",
+    "age": 28,
+    "club": "Jiangsu Phoenix (CHN), WCBA",
+    "int_games": 33
+   },
+   {
+    "no": 6,
+    "name": "LI Shanshan",
+    "pos": "PG",
+    "height": "1.78/ 5'10\"",
+    "dob": "3 MAR 1987",
+    "age": 29,
+    "club": "Jiangsu Phoenix (CHN), WCBA",
+    "int_games": 9
+   },
+   {
+    "no": 7,
+    "name": "SHAO Ting",
+    "pos": "SF",
+    "height": "1.84/ 6'0\"",
+    "dob": "10 DEC 1989",
+    "age": 26,
+    "club": "Beijing Great Wall (CHN), WCBA",
+    "int_games": 17
+   },
+   {
+    "no": 8,
+    "name": "WU Di",
+    "pos": "G",
+    "height": "1.82/ 6'0\"",
+    "dob": "27 OCT 1993",
+    "age": 22,
+    "club": "Henan Yichuan (CHN), WCBA",
+    "int_games": 10
+   },
+   {
+    "no": 9,
+    "name": "SUN Mengxin",
+    "pos": "F",
+    "height": "1.90/ 6'3\"",
+    "dob": "8 APR 1993",
+    "age": 23,
+    "club": "Bayi Kylins (CHN), WCBA",
+    "int_games": 11
+   },
+   {
+    "no": 10,
+    "name": "LU Wen (C)",
+    "pos": "SF",
+    "height": "1.88/ 6'2\"",
+    "dob": "26 FEB 1990",
+    "age": 26,
+    "club": "Bayi Kylins (CHN), WCBA",
+    "int_games": 32
+   },
+   {
+    "no": 11,
+    "name": "HUANG Sijing",
+    "pos": "PF",
+    "height": "1.90/ 6'3\"",
+    "dob": "8 JAN 1996",
+    "age": 20,
+    "club": "Guangdong Dolphins (CHN), WCBA",
+    "int_games": 26
+   },
+   {
+    "no": 12,
+    "name": "GAO Song",
+    "pos": "PF",
+    "height": "1.90/ 6'3\"",
+    "dob": "16 APR 1992",
+    "age": 24,
+    "club": "Beijing Great Wall (CHN), WCBA",
+    "int_games": 41
+   },
+   {
+    "no": 13,
+    "name": "SUN Mengran",
+    "pos": "C",
+    "height": "1.95/ 6'5\"",
+    "dob": "16 JUL 1992",
+    "age": 24,
+    "club": "Bayi Kylins (CHN), WCBA",
+    "int_games": 32
+   },
+   {
+    "no": 14,
+    "name": "HUANG Hongpin",
+    "pos": "C",
+    "height": "1.95/ 6'5\"",
+    "dob": "23 APR 1989",
+    "age": 27,
+    "club": "Shanxi Xing Rui Flame (CHN), WCBA",
+    "int_games": 50
+   },
+   {
+    "no": 15,
+    "name": "CHEN Nan",
+    "pos": "C",
+    "height": "1.95/ 6'5\"",
+    "dob": "8 JAN 1983",
+    "age": 33,
+    "club": "Bayi Kylins (CHN), WCBA",
+    "int_games": 78
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.86/",
+    "6'1\""
+   ],
+   "age": [
+    "25.3"
+   ],
+   "int": [
+    "28.5"
+   ]
+  },
+  "coach": "MAHER Thomas (AUS)"
+ },
+ {
+  "book": "rio2016",
+  "page": 13,
+  "gender": "W",
+  "team": "ESP",
+  "team_name": "Spain",
+  "players": [
+   {
+    "no": 2,
+    "name": "ROMERO Leticia",
+    "pos": "PG",
+    "height": "1.77/ 5'10\"",
+    "dob": "28 MAY 1995",
+    "age": 21,
+    "club": "Florida State (USA), NCAA",
+    "int_games": 90
+   },
+   {
+    "no": 4,
+    "name": "NICHOLLS Laura",
+    "pos": "PF",
+    "height": "1.90/ 6'3\"",
+    "dob": "26 FEB 1989",
+    "age": 27,
+    "club": "Wisla Krakow (POL), BLK",
+    "int_games": 122
+   },
+   {
+    "no": 6,
+    "name": "DOMINGUEZ Silvia",
+    "pos": "PG",
+    "height": "1.67/ 5'6\"",
+    "dob": "31 JAN 1987",
+    "age": 29,
+    "club": "Perfumerías Avenida (ESP), LFB",
+    "int_games": 119
+   },
+   {
+    "no": 7,
+    "name": "TORRENS Alba",
+    "pos": "F",
+    "height": "1.91/ 6'3\"",
+    "dob": "30 AUG 1989",
+    "age": 26,
+    "club": "UMMC Ekaterinburg (RUS), PBL",
+    "int_games": 112
+   },
+   {
+    "no": 9,
+    "name": "PALAU Laia (C)",
+    "pos": "PG",
+    "height": "1.81/ 5'11\"",
+    "dob": "10 SEP 1979",
+    "age": 36,
+    "club": "USK Praha (CZE), ZBL",
+    "int_games": 139
+   },
+   {
+    "no": 10,
+    "name": "XARGAY Marta",
+    "pos": "F",
+    "height": "1.80/ 5'11\"",
+    "dob": "20 DEC 1990",
+    "age": 25,
+    "club": "USK Praha (CZE), ZBL",
+    "int_games": 96
+   },
+   {
+    "no": 11,
+    "name": "RODRIGUEZ Leonor",
+    "pos": "SG",
+    "height": "1.80/ 5'11\"",
+    "dob": "21 OCT 1991",
+    "age": 24,
+    "club": "Perfumerías Avenida (ESP), LFB",
+    "int_games": 69
+   },
+   {
+    "no": 13,
+    "name": "PASCUA Lucila",
+    "pos": "C",
+    "height": "1.96/ 6'5\"",
+    "dob": "21 MAR 1983",
+    "age": 33,
+    "club": "Mann Filter (CRO), LFB",
+    "int_games": 132
+   },
+   {
+    "no": 15,
+    "name": "CRUZ Anna",
+    "pos": "G",
+    "height": "1.76/ 5'9\"",
+    "dob": "27 OCT 1986",
+    "age": 29,
+    "club": "Nadezhda (RUS), PBL",
+    "int_games": 95
+   },
+   {
+    "no": 19,
+    "name": "QUEVEDO Laura",
+    "pos": "F",
+    "height": "1.85/ 6'1\"",
+    "dob": "15 APR 1996",
+    "age": 20,
+    "club": "Universitario de Ferrol (ESP), LFB",
+    "int_games": 73
+   },
+   {
+    "no": 24,
+    "name": "GIL Laura",
+    "pos": "PF",
+    "height": "1.91/ 6'3\"",
+    "dob": "24 APR 1992",
+    "age": 24,
+    "club": "Cadí La Seu (ESP), LFB",
+    "int_games": 110
+   },
+   {
+    "no": 45,
+    "name": "NDOUR Astou",
+    "pos": "PF",
+    "height": "1.95/ 6'5\"",
+    "dob": "22 AUG 1994",
+    "age": 21,
+    "club": "Perfumerías Avenida (ESP), ACB",
+    "int_games": 55
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.84/",
+    "6'0\""
+   ],
+   "age": [
+    "26.3"
+   ],
+   "int": [
+    "101.0"
+   ]
+  },
+  "coach": "MONDELO Lucas"
+ },
+ {
+  "book": "rio2016",
+  "page": 14,
+  "gender": "W",
+  "team": "FRA",
+  "team_name": "France",
+  "players": [
+   {
+    "no": 4,
+    "name": "YACOUBOU Isabelle (C)",
+    "pos": "C",
+    "height": "1.90/ 6'3\"",
+    "dob": "21 APR 1986",
+    "age": 30,
+    "club": "Familia Schio (ITA), Lega A",
+    "int_games": 84
+   },
+   {
+    "no": 5,
+    "name": "MIYEM Endy",
+    "pos": "PF",
+    "height": "1.88/ 6'2\"",
+    "dob": "15 MAY 1988",
+    "age": 28,
+    "club": "Familia Schio (ITA), Lega A",
+    "int_games": 127
+   },
+   {
+    "no": 7,
+    "name": "GRUDA Sandrine",
+    "pos": "C",
+    "height": "1.93/ 6'4\"",
+    "dob": "25 JUN 1987",
+    "age": 29,
+    "club": "Fenerbahce (TUR), TKBL",
+    "int_games": 118
+   },
+   {
+    "no": 10,
+    "name": "MICHEL Sarah",
+    "pos": "SG",
+    "height": "1.80/ 5'11\"",
+    "dob": "10 JAN 1989",
+    "age": 27,
+    "club": "Lattes Montpellier (FRA), LFB",
+    "int_games": 33
+   },
+   {
+    "no": 11,
+    "name": "AYAYI Valeriane",
+    "pos": "F",
+    "height": "1.84/ 6'0\"",
+    "dob": "29 APR 1994",
+    "age": 22,
+    "club": "ESB Villeneuve D’Ascq (FRA), LFB",
+    "int_games": 51
+   },
+   {
+    "no": 12,
+    "name": "SKRELA Gaelle",
+    "pos": "G",
+    "height": "1.77/ 5'10\"",
+    "dob": "24 JAN 1983",
+    "age": 33,
+    "club": "Lattes Montpellier (FRA), LFB",
+    "int_games": 74
+   },
+   {
+    "no": 16,
+    "name": "CIAK Helena",
+    "pos": "C",
+    "height": "1.97/ 6'6\"",
+    "dob": "15 DEC 1989",
+    "age": 26,
+    "club": "Dynamo Kursk (RUS), PBL",
+    "int_games": 24
+   },
+   {
+    "no": 17,
+    "name": "JOHANNES Marine",
+    "pos": "G",
+    "height": "1.77/ 5'10\"",
+    "dob": "21 JAN 1995",
+    "age": 21,
+    "club": "Tango Bourges (FRA), LFB",
+    "int_games": 24
+   },
+   {
+    "no": 20,
+    "name": "BOUDERRA Amel",
+    "pos": "F",
+    "height": "1.63/ 5'4\"",
+    "dob": "26 MAR 1989",
+    "age": 27,
+    "club": "Charleville Mezieres (FRA), LFB",
+    "int_games": 16
+   },
+   {
+    "no": 21,
+    "name": "KAMBA Laetitia",
+    "pos": "PF",
+    "height": "1.87/ 6'2\"",
+    "dob": "10 JAN 1987",
+    "age": 29,
+    "club": "Cavigal Nice (FRA), LFB",
+    "int_games": 37
+   },
+   {
+    "no": 22,
+    "name": "EPOUPA Olivia",
+    "pos": "PG",
+    "height": "1.64/ 5'5\"",
+    "dob": "30 APR 1994",
+    "age": 22,
+    "club": "ESB Villeneuve D’Ascq (FRA), LFB",
+    "int_games": 76
+   },
+   {
+    "no": 25,
+    "name": "AMANT Marielle",
+    "pos": "PF",
+    "height": "1.90/ 6'3\"",
+    "dob": "9 DEC 1989",
+    "age": 26,
+    "club": "ESB Villeneuve D’Ascq (FRA), LFB",
+    "int_games": 81
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.83/",
+    "6'0\""
+   ],
+   "age": [
+    "26.7"
+   ],
+   "int": [
+    "62.1"
+   ]
+  },
+  "coach": "GARNIER Valerie"
+ },
+ {
+  "book": "rio2016",
+  "page": 15,
+  "gender": "W",
+  "team": "JPN",
+  "team_name": "Japan",
+  "players": [
+   {
+    "no": 4,
+    "name": "KONDO Kaede",
+    "pos": "SF",
+    "height": "1.73/ 5'8\"",
+    "dob": "6 OCT 1991",
+    "age": 24,
+    "club": "Toyota Antelopes (JPN), WJBL",
+    "int_games": 0
+   },
+   {
+    "no": 5,
+    "name": "MIYAZAWA Yuki",
+    "pos": "SF",
+    "height": "1.82/ 6'0\"",
+    "dob": "2 JUN 1993",
+    "age": 23,
+    "club": "JX Eneos Sunflowers (JPN), WJBL",
+    "int_games": 25
+   },
+   {
+    "no": 6,
+    "name": "MAMIYA Yuka",
+    "pos": "SF",
+    "height": "1.85/ 6'1\"",
+    "dob": "3 APR 1990",
+    "age": 26,
+    "club": "JX Eneos Sunflowers (JPN), WJBL",
+    "int_games": 37
+   },
+   {
+    "no": 7,
+    "name": "KURIHARA Mika",
+    "pos": "SF",
+    "height": "1.76/ 5'9\"",
+    "dob": "14 MAY 1989",
+    "age": 27,
+    "club": "Toyota Antelopes (JPN), WJBL",
+    "int_games": 10
+   },
+   {
+    "no": 8,
+    "name": "TAKADA Maki",
+    "pos": "PF",
+    "height": "1.83/ 6'0\"",
+    "dob": "23 AUG 1989",
+    "age": 26,
+    "club": "Denso Iris (JPN), WJBL",
+    "int_games": 34
+   },
+   {
+    "no": 9,
+    "name": "MIYOSHI Naho",
+    "pos": "G",
+    "height": "1.65/ 5'5\"",
+    "dob": "21 DEC 1993",
+    "age": 22,
+    "club": "Chanson Cosmetics Chanson V-Magic (JPN), WJBL",
+    "int_games": 8
+   },
+   {
+    "no": 10,
+    "name": "TOKASHIKI Ramu",
+    "pos": "PF",
+    "height": "1.91/ 6'3\"",
+    "dob": "11 JUN 1991",
+    "age": 25,
+    "club": "Seattle Storm (USA), WNBA",
+    "int_games": 23
+   },
+   {
+    "no": 11,
+    "name": "NAGAOKA Moeko",
+    "pos": "F",
+    "height": "1.77/ 5'10\"",
+    "dob": "29 DEC 1993",
+    "age": 22,
+    "club": "Fujitsu Red Wave (JPN), WJBL",
+    "int_games": 24
+   },
+   {
+    "no": 12,
+    "name": "YOSHIDA Asami (C)",
+    "pos": "PG",
+    "height": "1.65/ 5'5\"",
+    "dob": "9 OCT 1987",
+    "age": 28,
+    "club": "JX Eneos Sunflowers (JPN), WJBL",
+    "int_games": 57
+   },
+   {
+    "no": 13,
+    "name": "MACHIDA Rui",
+    "pos": "PG",
+    "height": "1.61/ 5'3\"",
+    "dob": "8 MAR 1993",
+    "age": 23,
+    "club": "Fujitsu Red Wave (JPN), WJBL",
+    "int_games": 16
+   },
+   {
+    "no": 14,
+    "name": "MOTOKAWA Sanae",
+    "pos": "F",
+    "height": "1.75/ 5'9\"",
+    "dob": "2 APR 1992",
+    "age": 24,
+    "club": "Chanson Cosmetics Chanson V-Magic (JPN), WJBL",
+    "int_games": 16
+   },
+   {
+    "no": 15,
+    "name": "O Asako",
+    "pos": "C",
+    "height": "1.89/ 6'2\"",
+    "dob": "16 DEC 1987",
+    "age": 28,
+    "club": "Mitsubishi Electric Koalas (JPN), WJBL",
+    "int_games": 17
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.77/",
+    "5'10\""
+   ],
+   "age": [
+    "24.8"
+   ],
+   "int": [
+    "22.3"
+   ]
+  },
+  "coach": "UTSUMI Tomohide"
+ },
+ {
+  "book": "rio2016",
+  "page": 16,
+  "gender": "W",
+  "team": "SEN",
+  "team_name": "Senegal",
+  "players": [
+   {
+    "no": 4,
+    "name": "THIAM Oumoul",
+    "pos": "SG",
+    "height": "1.79/ 5'10\"",
+    "dob": "3 FEB 1990",
+    "age": 26,
+    "club": "Campus Promete Logrono (ESP), LFB",
+    "int_games": 16
+   },
+   {
+    "no": 5,
+    "name": "TRAORE Aya (C)",
+    "pos": "F",
+    "height": "1.83/ 6'0\"",
+    "dob": "27 JUL 1983",
+    "age": 33,
+    "club": "CB Conquero Huelva (ESP), LFB",
+    "int_games": 52
+   },
+   {
+    "no": 6,
+    "name": "DIEME Bintou",
+    "pos": "PG",
+    "height": "1.67/ 5'6\"",
+    "dob": "1 FEB 1984",
+    "age": 32,
+    "club": "Tarbes Gespe Basket (FRA), LFB",
+    "int_games": 0
+   },
+   {
+    "no": 7,
+    "name": "DIENG Fatou",
+    "pos": "PG",
+    "height": "1.67/ 5'6\"",
+    "dob": "18 AUG 1983",
+    "age": 32,
+    "club": "ASC Ville de Dakar (SEN), D1",
+    "int_games": 52
+   },
+   {
+    "no": 8,
+    "name": "DIOUF Diodio",
+    "pos": "G",
+    "height": "1.70/ 5'7\"",
+    "dob": "15 DEC 1984",
+    "age": 31,
+    "club": "Dakar Université Club (SEN), D1",
+    "int_games": 66
+   },
+   {
+    "no": 9,
+    "name": "WANE Lala",
+    "pos": "F",
+    "height": "1.79/ 5'10\"",
+    "dob": "15 JUL 1989",
+    "age": 27,
+    "club": "US Poinconnet (FRA), NF2",
+    "int_games": 0
+   },
+   {
+    "no": 10,
+    "name": "TRAORE Astou",
+    "pos": "PF",
+    "height": "1.85/ 6'1\"",
+    "dob": "30 APR 1981",
+    "age": 35,
+    "club": "Belfius Namur (BEL), TDW",
+    "int_games": 56
+   },
+   {
+    "no": 11,
+    "name": "DIARRA Maimouna",
+    "pos": "C",
+    "height": "1.98/ 6'6\"",
+    "dob": "30 JAN 1991",
+    "age": 25,
+    "club": "Desportivo 1° de Agosto (ANG), D1",
+    "int_games": 16
+   },
+   {
+    "no": 12,
+    "name": "SY Mame Marie",
+    "pos": "PF",
+    "height": "1.85/ 6'1\"",
+    "dob": "25 MAR 1985",
+    "age": 31,
+    "club": "ESB Villeneuve D'Ascq (FRA), LFB",
+    "int_games": 37
+   },
+   {
+    "no": 13,
+    "name": "TOURE Oumou",
+    "pos": "C",
+    "height": "1.89/ 6'2\"",
+    "dob": "18 FEB 1988",
+    "age": 28,
+    "club": "Landerneau Bretagne Basket (FRA), LF2",
+    "int_games": 8
+   },
+   {
+    "no": 14,
+    "name": "ROSCHE Marie-Sadio",
+    "pos": "C",
+    "height": "1.90/ 6'3\"",
+    "dob": "10 AUG 1987",
+    "age": 28,
+    "club": "Avenir Chartres (FRA), LF2",
+    "int_games": 0
+   },
+   {
+    "no": 15,
+    "name": "FALL Aida",
+    "pos": "C",
+    "height": "1.93/ 6'4\"",
+    "dob": "10 NOV 1986",
+    "age": 29,
+    "club": "Nantes Reze Basket (FRA), LFB",
+    "int_games": 0
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.82/",
+    "6'0\""
+   ],
+   "age": [
+    "29.8"
+   ],
+   "int": [
+    "25.3"
+   ]
+  },
+  "coach": "GAYE Mamadou Moustapha"
+ },
+ {
+  "book": "rio2016",
+  "page": 17,
+  "gender": "W",
+  "team": "SRB",
+  "team_name": "Serbia",
+  "players": [
+   {
+    "no": 4,
+    "name": "RADOCAJ Tamara",
+    "pos": "PG",
+    "height": "1.70/ 5'7\"",
+    "dob": "23 DEC 1987",
+    "age": 28,
+    "club": "",
+    "int_games": 105
+   },
+   {
+    "no": 5,
+    "name": "PETROVIC Sonja",
+    "pos": "F",
+    "height": "1.89/ 6'2\"",
+    "dob": "18 FEB 1989",
+    "age": 27,
+    "club": "USK Praha (CZE), ZBL",
+    "int_games": 90
+   },
+   {
+    "no": 6,
+    "name": "CADO Sasa",
+    "pos": "SG",
+    "height": "1.78/ 5'10\"",
+    "dob": "13 JUL 1989",
+    "age": 27,
+    "club": "Istanbul Universitesi SK (TUR), KBSL",
+    "int_games": 62
+   },
+   {
+    "no": 7,
+    "name": "KRNJIC Sara",
+    "pos": "C",
+    "height": "1.93/ 6'4\"",
+    "dob": "15 JUL 1991",
+    "age": 25,
+    "club": "",
+    "int_games": 95
+   },
+   {
+    "no": 8,
+    "name": "JOVANOVIC Nevena",
+    "pos": "SG",
+    "height": "1.79/ 5'10\"",
+    "dob": "30 JUN 1990",
+    "age": 26,
+    "club": "Yakin Dogu B.G.D. (TUR), KBSL",
+    "int_games": 88
+   },
+   {
+    "no": 9,
+    "name": "MILOVANOVIC Jelena",
+    "pos": "PF",
+    "height": "1.90/ 6'3\"",
+    "dob": "28 APR 1989",
+    "age": 27,
+    "club": "Perfumerias Avenida (ESP), LFB",
+    "int_games": 102
+   },
+   {
+    "no": 10,
+    "name": "BUTULIJA Dajana",
+    "pos": "G",
+    "height": "1.75/ 5'9\"",
+    "dob": "23 FEB 1986",
+    "age": 30,
+    "club": "",
+    "int_games": 65
+   },
+   {
+    "no": 11,
+    "name": "CRVENDAKIC Aleksandra",
+    "pos": "SF",
+    "height": "1.87/ 6'2\"",
+    "dob": "17 MAR 1996",
+    "age": 20,
+    "club": "Uniqa Sopron (HUN), A Division",
+    "int_games": 91
+   },
+   {
+    "no": 12,
+    "name": "STANKOVIC Dragana",
+    "pos": "C",
+    "height": "1.95/ 6'5\"",
+    "dob": "18 JAN 1995",
+    "age": 21,
+    "club": "Hatay BSB (TUR), KBSL",
+    "int_games": 36
+   },
+   {
+    "no": 13,
+    "name": "DABOVIC Milica (C)",
+    "pos": "PG",
+    "height": "1.73/ 5'8\"",
+    "dob": "16 FEB 1982",
+    "age": 34,
+    "club": "",
+    "int_games": 74
+   },
+   {
+    "no": 14,
+    "name": "DABOVIC Ana",
+    "pos": "SG",
+    "height": "1.83/ 6'0\"",
+    "dob": "18 AUG 1989",
+    "age": 26,
+    "club": "Dynamo Moscow (RUS), PBL",
+    "int_games": 72
+   },
+   {
+    "no": 15,
+    "name": "PAGE Danielle",
+    "pos": "PF",
+    "height": "1.88/ 6'2\"",
+    "dob": "14 NOV 1986",
+    "age": 29,
+    "club": "Uniqa Sopron (HUN), A Division",
+    "int_games": 14
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.83/",
+    "6'0\""
+   ],
+   "age": [
+    "26.7"
+   ],
+   "int": [
+    "74.5"
+   ]
+  },
+  "coach": "MALJKOVIC Marina"
+ },
+ {
+  "book": "rio2016",
+  "page": 18,
+  "gender": "W",
+  "team": "TUR",
+  "team_name": "Turkey",
+  "players": [
+   {
+    "no": 4,
+    "name": "CAKIR Olcay",
+    "pos": "PG",
+    "height": "1.82/ 6'0\"",
+    "dob": "13 JUL 1993",
+    "age": 23,
+    "club": "Fenerbahce (TUR), KBSL",
+    "int_games": 76
+   },
+   {
+    "no": 5,
+    "name": "CANITEZ Tugce",
+    "pos": "PF",
+    "height": "1.88/ 6'2\"",
+    "dob": "10 NOV 1990",
+    "age": 25,
+    "club": "Fenerbahce (TUR), KBSL",
+    "int_games": 88
+   },
+   {
+    "no": 7,
+    "name": "VARDARLI DEMIRMEN Birsel",
+    "pos": "PG",
+    "height": "1.75/ 5'9\"",
+    "dob": "12 JUL 1984",
+    "age": 32,
+    "club": "Fenerbahce (TUR), KBSL",
+    "int_games": 95
+   },
+   {
+    "no": 8,
+    "name": "URAL Esra",
+    "pos": "C",
+    "height": "1.98/ 6'6\"",
+    "dob": "18 AUG 1991",
+    "age": 24,
+    "club": "Abdullah Gul Universitesi (TUR), KBSL",
+    "int_games": 41
+   },
+   {
+    "no": 9,
+    "name": "CAGLAR Bahar",
+    "pos": "PF",
+    "height": "1.90/ 6'3\"",
+    "dob": "28 SEP 1988",
+    "age": 27,
+    "club": "Galatasaray (TUR), KBSL",
+    "int_games": 127
+   },
+   {
+    "no": 10,
+    "name": "ALBEN Isil",
+    "pos": "PG",
+    "height": "1.72/ 5'8\"",
+    "dob": "22 FEB 1986",
+    "age": 30,
+    "club": "Galatasaray (TUR), KBSL",
+    "int_games": 101
+   },
+   {
+    "no": 11,
+    "name": "YILMAZ Nevriye (C)",
+    "pos": "C",
+    "height": "1.92/ 6'4\"",
+    "dob": "16 JUN 1980",
+    "age": 36,
+    "club": "Galatasaray (TUR), KBSL",
+    "int_games": 119
+   },
+   {
+    "no": 12,
+    "name": "SANDERS Lara",
+    "pos": "C",
+    "height": "1.91/ 6'3\"",
+    "dob": "11 SEP 1986",
+    "age": 29,
+    "club": "Abdullah Gul Universitesi (TUR), KBSL",
+    "int_games": 21
+   },
+   {
+    "no": 13,
+    "name": "CORA Ayse",
+    "pos": "SG",
+    "height": "1.75/ 5'9\"",
+    "dob": "3 MAR 1993",
+    "age": 23,
+    "club": "Beskitas (TUR), KBSL",
+    "int_games": 84
+   },
+   {
+    "no": 14,
+    "name": "IVEGIN UNER Saziye",
+    "pos": "PF",
+    "height": "1.80/ 5'11\"",
+    "dob": "8 FEB 1982",
+    "age": 34,
+    "club": "Beskitas (TUR), KBSL",
+    "int_games": 121
+   },
+   {
+    "no": 15,
+    "name": "SENYUREK Tilbe",
+    "pos": "PF",
+    "height": "1.89/ 6'2\"",
+    "dob": "26 APR 1995",
+    "age": 21,
+    "club": "Botasspor (TUR), KBSL",
+    "int_games": 66
+   },
+   {
+    "no": 33,
+    "name": "KIMYACIOGLU Sebnem Nezahat",
+    "pos": "PF",
+    "height": "1.82/ 6'0\"",
+    "dob": "14 JUN 1983",
+    "age": 33,
+    "club": "Yakin Dogu B.G.D. (TUR), KBSL",
+    "int_games": 31
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.85/",
+    "6'1\""
+   ],
+   "age": [
+    "28.1"
+   ],
+   "int": [
+    "80.8"
+   ]
+  },
+  "coach": "MEMNUN Ekrem"
+ },
+ {
+  "book": "rio2016",
+  "page": 19,
+  "gender": "W",
+  "team": "USA",
+  "team_name": "United States of America",
+  "players": [
+   {
+    "no": 4,
+    "name": "WHALEN Lindsay",
+    "pos": "G",
+    "height": "1.75/ 5'9\"",
+    "dob": "9 MAY 1982",
+    "age": 34,
+    "club": "Minnesota Lynx (USA), WNBA",
+    "int_games": 31
+   },
+   {
+    "no": 5,
+    "name": "AUGUSTUS Seimone",
+    "pos": "F",
+    "height": "1.83/ 6'0\"",
+    "dob": "30 APR 1984",
+    "age": 32,
+    "club": "Minnesota Lynx (USA), WNBA",
+    "int_games": 47
+   },
+   {
+    "no": 6,
+    "name": "BIRD Sue (C)",
+    "pos": "G",
+    "height": "1.75/ 5'9\"",
+    "dob": "16 OCT 1980",
+    "age": 35,
+    "club": "Seattle Storm (USA), WNBA",
+    "int_games": 65
+   },
+   {
+    "no": 7,
+    "name": "MOORE Maya",
+    "pos": "F",
+    "height": "1.83/ 6'0\"",
+    "dob": "11 JUN 1989",
+    "age": 27,
+    "club": "Minnesota Lynx (USA), WNBA",
+    "int_games": 36
+   },
+   {
+    "no": 8,
+    "name": "McCOUGHTRY Angel",
+    "pos": "SF",
+    "height": "1.85/ 6'1\"",
+    "dob": "10 SEP 1986",
+    "age": 29,
+    "club": "Atlanta Dream (USA), WNBA",
+    "int_games": 28
+   },
+   {
+    "no": 9,
+    "name": "STEWART Breanna",
+    "pos": "PF",
+    "height": "1.93/ 6'4\"",
+    "dob": "27 AUG 1994",
+    "age": 21,
+    "club": "Seattle Storm (USA), WNBA",
+    "int_games": 51
+   },
+   {
+    "no": 10,
+    "name": "CATCHINGS Tamika",
+    "pos": "F",
+    "height": "1.85/ 6'1\"",
+    "dob": "21 JUL 1979",
+    "age": 37,
+    "club": "Indiana Fever (USA), WNBA",
+    "int_games": 60
+   },
+   {
+    "no": 11,
+    "name": "DELLE DONNE Elena",
+    "pos": "SF",
+    "height": "1.95/ 6'5\"",
+    "dob": "5 SEP 1989",
+    "age": 26,
+    "club": "Chicago Sky (USA), WNBA",
+    "int_games": 0
+   },
+   {
+    "no": 12,
+    "name": "TAURASI Diana",
+    "pos": "G",
+    "height": "1.82/ 6'0\"",
+    "dob": "11 JUN 1982",
+    "age": 34,
+    "club": "Phoenix Mercury (USA), WNBA",
+    "int_games": 63
+   },
+   {
+    "no": 13,
+    "name": "FOWLES Sylvia",
+    "pos": "C",
+    "height": "1.98/ 6'6\"",
+    "dob": "6 OCT 1985",
+    "age": 30,
+    "club": "Minnesota Lynx (USA), WNBA",
+    "int_games": 28
+   },
+   {
+    "no": 14,
+    "name": "CHARLES Tina",
+    "pos": "C",
+    "height": "1.93/ 6'4\"",
+    "dob": "5 DEC 1988",
+    "age": 27,
+    "club": "New York Liberty (USA), WNBA",
+    "int_games": 27
+   },
+   {
+    "no": 15,
+    "name": "GRINER Brittney",
+    "pos": "C",
+    "height": "2.03/ 6'8\"",
+    "dob": "18 OCT 1990",
+    "age": 25,
+    "club": "Phoenix Mercury (USA), WNBA",
+    "int_games": 6
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.88/",
+    "6'2\""
+   ],
+   "age": [
+    "29.8"
+   ],
+   "int": [
+    "36.8"
+   ]
+  },
+  "coach": "AURIEMMA Geno"
+ },
+ {
+  "book": "rio2016",
+  "page": 117,
+  "gender": "M",
+  "team": "ARG",
+  "team_name": "Argentina",
+  "players": [
+   {
+    "no": 4,
+    "name": "SCOLA Luis (C)",
+    "pos": "PF",
+    "height": "2.04/ 6'8\"",
+    "dob": "30 APR 1980",
+    "age": 36,
+    "club": "Toronto Raptors (CAN), NBA",
+    "int_games": 150
+   },
+   {
+    "no": 5,
+    "name": "GINOBILI Manu",
+    "pos": "SG",
+    "height": "1.98/ 6'6\"",
+    "dob": "28 JUL 1977",
+    "age": 39,
+    "club": "San Antonio Spurs (USA), NBA",
+    "int_games": 82
+   },
+   {
+    "no": 7,
+    "name": "CAMPAZZO Facundo",
+    "pos": "PG",
+    "height": "1.81/ 5'11\"",
+    "dob": "23 MAR 1991",
+    "age": 25,
+    "club": "UCAM Murcia (ESP), ACB",
+    "int_games": 52
+   },
+   {
+    "no": 8,
+    "name": "LAPROVITTOLA Nicolas",
+    "pos": "PG",
+    "height": "1.93/ 6'4\"",
+    "dob": "31 JAN 1990",
+    "age": 26,
+    "club": "Estudiantes (ESP), ACB",
+    "int_games": 68
+   },
+   {
+    "no": 9,
+    "name": "BRUSSINO Nicolas",
+    "pos": "SF",
+    "height": "2.00/ 6'7\"",
+    "dob": "2 MAR 1993",
+    "age": 23,
+    "club": "Dallas Mavericks (USA), NBA",
+    "int_games": 33
+   },
+   {
+    "no": 10,
+    "name": "DELFINO Carlos",
+    "pos": "SG",
+    "height": "2.00/ 6'7\"",
+    "dob": "29 AUG 1982",
+    "age": 33,
+    "club": "",
+    "int_games": 84
+   },
+   {
+    "no": 12,
+    "name": "DELIA Marcos",
+    "pos": "C",
+    "height": "2.09/ 6'10\"",
+    "dob": "8 APR 1992",
+    "age": 24,
+    "club": "Obras Basket (ARG), Liga A",
+    "int_games": 84
+   },
+   {
+    "no": 13,
+    "name": "NOCIONI Andres",
+    "pos": "SF",
+    "height": "2.01/ 6'7\"",
+    "dob": "30 NOV 1979",
+    "age": 36,
+    "club": "Real Madrid (ESP), ACB",
+    "int_games": 87
+   },
+   {
+    "no": 14,
+    "name": "DECK Gabriel",
+    "pos": "SF",
+    "height": "1.97/ 6'6\"",
+    "dob": "8 FEB 1995",
+    "age": 21,
+    "club": "Quimsa (ARG), Liga A",
+    "int_games": 67
+   },
+   {
+    "no": 19,
+    "name": "MAINOLDI Leo",
+    "pos": "C",
+    "height": "2.04/ 6'8\"",
+    "dob": "4 MAR 1985",
+    "age": 31,
+    "club": "Gimnasia y Esgrima de Comodoro (ARG), Liga A",
+    "int_games": 93
+   },
+   {
+    "no": 29,
+    "name": "GARINO Patricio",
+    "pos": "SG",
+    "height": "1.96/ 6'5\"",
+    "dob": "17 MAY 1993",
+    "age": 23,
+    "club": "G. Washington University (USA), NCAA",
+    "int_games": 51
+   },
+   {
+    "no": 35,
+    "name": "ACUNA Roberto",
+    "pos": "C",
+    "height": "2.08/ 6'10\"",
+    "dob": "14 SEP 1990",
+    "age": 25,
+    "club": "Penarol de Mar del Plata (ARG), Liga A / White",
+    "int_games": 6
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.99/",
+    "6'6\""
+   ],
+   "age": [
+    "28.5"
+   ],
+   "int": [
+    "71.4"
+   ]
+  },
+  "coach": "HERNANDEZ Sergio Santos"
+ },
+ {
+  "book": "rio2016",
+  "page": 118,
+  "gender": "M",
+  "team": "AUS",
+  "team_name": "Australia",
+  "players": [
+   {
+    "no": 4,
+    "name": "GOULDING Chris",
+    "pos": "SG",
+    "height": "1.92/ 6'4\"",
+    "dob": "24 OCT 1988",
+    "age": 27,
+    "club": "Melbourne United (AUS), NBL",
+    "int_games": 17
+   },
+   {
+    "no": 5,
+    "name": "MILLS Patty",
+    "pos": "G",
+    "height": "1.83/ 6'0\"",
+    "dob": "11 AUG 1988",
+    "age": 27,
+    "club": "San Antonio Spurs (USA), NBA",
+    "int_games": 44
+   },
+   {
+    "no": 6,
+    "name": "BOGUT Andrew",
+    "pos": "C",
+    "height": "2.07/ 6'9\"",
+    "dob": "28 NOV 1984",
+    "age": 31,
+    "club": "Dallas Mavericks (USA), NBA",
+    "int_games": 37
+   },
+   {
+    "no": 7,
+    "name": "INGLES Joe",
+    "pos": "SF",
+    "height": "2.04/ 6'8\"",
+    "dob": "2 OCT 1987",
+    "age": 28,
+    "club": "Utah Jazz (USA), NBA",
+    "int_games": 39
+   },
+   {
+    "no": 8,
+    "name": "DELLAVEDOVA Matthew",
+    "pos": "G",
+    "height": "1.91/ 6'3\"",
+    "dob": "8 SEP 1990",
+    "age": 25,
+    "club": "Milwaukee Bucks (USA), NBA",
+    "int_games": 34
+   },
+   {
+    "no": 9,
+    "name": "BROEKHOFF Ryan",
+    "pos": "F",
+    "height": "2.01/ 6'7\"",
+    "dob": "23 AUG 1990",
+    "age": 25,
+    "club": "Lokomotiv Kuban (RUS), PBL",
+    "int_games": 19
+   },
+   {
+    "no": 10,
+    "name": "BAIRSTOW Cameron",
+    "pos": "F",
+    "height": "2.06/ 6'9\"",
+    "dob": "7 DEC 1990",
+    "age": 25,
+    "club": "Brisbane Bullets (AUS), NBL",
+    "int_games": 10
+   },
+   {
+    "no": 11,
+    "name": "LISCH Kevin",
+    "pos": "G",
+    "height": "1.88/ 6'2\"",
+    "dob": "16 MAY 1986",
+    "age": 30,
+    "club": "Sydney Kings (AUS), NBL",
+    "int_games": 0
+   },
+   {
+    "no": 12,
+    "name": "BAYNES Aron",
+    "pos": "F",
+    "height": "2.07/ 6'9\"",
+    "dob": "9 DEC 1986",
+    "age": 29,
+    "club": "Detroit Pistons (USA), NBA",
+    "int_games": 27
+   },
+   {
+    "no": 13,
+    "name": "ANDERSEN David (C)",
+    "pos": "C",
+    "height": "2.10/ 6'11\"",
+    "dob": "23 JUN 1980",
+    "age": 36,
+    "club": "Melbourne United (AUS), NBL",
+    "int_games": 65
+   },
+   {
+    "no": 14,
+    "name": "MOTUM Brock",
+    "pos": "PF",
+    "height": "2.08/ 6'10\"",
+    "dob": "16 OCT 1990",
+    "age": 25,
+    "club": "Zalgiris Kaunas (LTU), LKL",
+    "int_games": 17
+   },
+   {
+    "no": 15,
+    "name": "MARTIN Damian",
+    "pos": "G",
+    "height": "1.86/ 6'1\"",
+    "dob": "5 SEP 1984",
+    "age": 31,
+    "club": "Perth Wildcats (AUS), NBL",
+    "int_games": 23
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.99/",
+    "6'6\""
+   ],
+   "age": [
+    "28.3"
+   ],
+   "int": [
+    "27.7"
+   ]
+  },
+  "coach": "LEMANIS Andrej"
+ },
+ {
+  "book": "rio2016",
+  "page": 119,
+  "gender": "M",
+  "team": "BRA",
+  "team_name": "Brazil",
+  "players": [
+   {
+    "no": 5,
+    "name": "NETO Raulzinho",
+    "pos": "PG",
+    "height": "1.92/ 6'4\"",
+    "dob": "19 MAY 1992",
+    "age": 24,
+    "club": "Utah Jazz (USA), NBA",
+    "int_games": 51
+   },
+   {
+    "no": 6,
+    "name": "FELICIO Cristiano",
+    "pos": "C",
+    "height": "2.08/ 6'10\"",
+    "dob": "7 JUL 1992",
+    "age": 24,
+    "club": "Chicago Bulls (USA), NBA",
+    "int_games": 33
+   },
+   {
+    "no": 8,
+    "name": "BENITE Vitor",
+    "pos": "SG",
+    "height": "1.90/ 6'3\"",
+    "dob": "20 FEB 1990",
+    "age": 26,
+    "club": "UCAM Murcia (ESP), ACB",
+    "int_games": 56
+   },
+   {
+    "no": 9,
+    "name": "HUERTAS Marcelinho (C)",
+    "pos": "PG",
+    "height": "1.91/ 6'3\"",
+    "dob": "25 MAY 1983",
+    "age": 33,
+    "club": "LA Lakers (USA), NBA",
+    "int_games": 94
+   },
+   {
+    "no": 10,
+    "name": "GARCIA Alex",
+    "pos": "SF",
+    "height": "1.92/ 6'4\"",
+    "dob": "4 MAR 1980",
+    "age": 36,
+    "club": "Bauru (BRA), NBB",
+    "int_games": 114
+   },
+   {
+    "no": 12,
+    "name": "GIOVANNONI Guilherme",
+    "pos": "PF",
+    "height": "2.04/ 6'8\"",
+    "dob": "2 JUN 1980",
+    "age": 36,
+    "club": "Uniceub BRB Brasilia (BRA), NBB",
+    "int_games": 126
+   },
+   {
+    "no": 13,
+    "name": "HILARIO Nene",
+    "pos": "C",
+    "height": "2.11/ 6'11\"",
+    "dob": "13 SEP 1982",
+    "age": 33,
+    "club": "Houston Rockets (USA), NBA",
+    "int_games": 34
+   },
+   {
+    "no": 14,
+    "name": "MARQUINHOS Marcus Vinicius",
+    "pos": "SF",
+    "height": "2.07/ 6'9\"",
+    "dob": "31 MAY 1984",
+    "age": 32,
+    "club": "Flamengo (BRA), NBB",
+    "int_games": 63
+   },
+   {
+    "no": 19,
+    "name": "BARBOSA Leandro",
+    "pos": "SG",
+    "height": "1.94/ 6'4\"",
+    "dob": "28 NOV 1982",
+    "age": 33,
+    "club": "Phoenix Suns (USA), NBA",
+    "int_games": 79
+   },
+   {
+    "no": 23,
+    "name": "LIMA Augusto",
+    "pos": "C",
+    "height": "2.06/ 6'9\"",
+    "dob": "17 SEP 1991",
+    "age": 24,
+    "club": "Real Madrid (ESP), ACB",
+    "int_games": 40
+   },
+   {
+    "no": 30,
+    "name": "HETTSHEIMEIR Rafael",
+    "pos": "PF",
+    "height": "2.08/ 6'10\"",
+    "dob": "16 JUN 1986",
+    "age": 30,
+    "club": "Bauru (BRA), NBB",
+    "int_games": 25
+   },
+   {
+    "no": 55,
+    "name": "LUZ Rafael",
+    "pos": "PG",
+    "height": "1.88/ 6'2\"",
+    "dob": "11 FEB 1992",
+    "age": 24,
+    "club": "Laboral Kutxa Vitoria (ESP), ACB",
+    "int_games": 50
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.99/",
+    "6'6\""
+   ],
+   "age": [
+    "29.6"
+   ],
+   "int": [
+    "63.8"
+   ]
+  },
+  "coach": "MAGNANO Ruben (ARG)"
+ },
+ {
+  "book": "rio2016",
+  "page": 120,
+  "gender": "M",
+  "team": "CHN",
+  "team_name": "People's Republic of China",
+  "players": [
+   {
+    "no": 4,
+    "name": "ZHAO Jiwei",
+    "pos": "G",
+    "height": "1.85/ 6'1\"",
+    "dob": "25 AUG 1995",
+    "age": 20,
+    "club": "Liaoning Jiebao Hunters (CHN), CBA",
+    "int_games": 33
+   },
+   {
+    "no": 5,
+    "name": "SUI Ran",
+    "pos": "G",
+    "height": "1.93/ 6'4\"",
+    "dob": "25 JUN 1992",
+    "age": 24,
+    "club": "Shandong Flaming Bulls (CHN), CBA",
+    "int_games": 0
+   },
+   {
+    "no": 6,
+    "name": "GUO Ailun",
+    "pos": "G",
+    "height": "1.92/ 6'4\"",
+    "dob": "14 NOV 1993",
+    "age": 22,
+    "club": "Lianong Jiebao Hunters (CHN), CBA",
+    "int_games": 42
+   },
+   {
+    "no": 8,
+    "name": "DING Yanyuhang",
+    "pos": "SF",
+    "height": "2.00/ 6'7\"",
+    "dob": "20 AUG 1993",
+    "age": 22,
+    "club": "Shandong Flaming Bulls (CHN), CBA",
+    "int_games": 9
+   },
+   {
+    "no": 9,
+    "name": "ZHAI Xiaochuan",
+    "pos": "F",
+    "height": "2.04/ 6'8\"",
+    "dob": "24 MAR 1993",
+    "age": 23,
+    "club": "Shougang Beijing Ducks (CHN), CBA",
+    "int_games": 22
+   },
+   {
+    "no": 10,
+    "name": "ZHOU Peng (C)",
+    "pos": "F",
+    "height": "2.06/ 6'9\"",
+    "dob": "11 OCT 1989",
+    "age": 26,
+    "club": "Guangdong Southern Tigers (CHN), CBA",
+    "int_games": 29
+   },
+   {
+    "no": 11,
+    "name": "YI Jianlian",
+    "pos": "F",
+    "height": "2.13/ 7'0\"",
+    "dob": "27 OCT 1987",
+    "age": 28,
+    "club": "Guangdong Southern Tigers (CHN), CBA",
+    "int_games": 93
+   },
+   {
+    "no": 12,
+    "name": "LI Gen",
+    "pos": "F",
+    "height": "1.96/ 6'5\"",
+    "dob": "15 AUG 1988",
+    "age": 27,
+    "club": "Xinjiang Flying Tigers (CHN), CBA",
+    "int_games": 9
+   },
+   {
+    "no": 13,
+    "name": "LI Muhao",
+    "pos": "C",
+    "height": "2.18/ 7'2\"",
+    "dob": "2 JUN 1992",
+    "age": 24,
+    "club": "Dongguan N.C. Leopards (CHN), CBA",
+    "int_games": 14
+   },
+   {
+    "no": 14,
+    "name": "ZOU Yuchen",
+    "pos": "F",
+    "height": "2.03/ 6'8\"",
+    "dob": "5 JUL 1996",
+    "age": 20,
+    "club": "Bayi Rockets (CHN), CBA",
+    "int_games": 9
+   },
+   {
+    "no": 15,
+    "name": "ZHOU Qi",
+    "pos": "C",
+    "height": "2.17/ 7'1\"",
+    "dob": "16 JAN 1996",
+    "age": 20,
+    "club": "Xinjiang Flying Tigers (CHN), CBA",
+    "int_games": 42
+   },
+   {
+    "no": 31,
+    "name": "WANG Zhelin",
+    "pos": "C",
+    "height": "2.14/ 7'0\"",
+    "dob": "20 JAN 1994",
+    "age": 22,
+    "club": "Fujian Quanzhou Bank (CHN), CBA",
+    "int_games": 31
+   }
+  ],
+  "avg": {
+   "height": [
+    "2.03/",
+    "6'8\""
+   ],
+   "age": [
+    "23.2"
+   ],
+   "int": [
+    "27.8"
+   ]
+  },
+  "coach": "GONG Luming"
+ },
+ {
+  "book": "rio2016",
+  "page": 121,
+  "gender": "M",
+  "team": "CRO",
+  "team_name": "Croatia",
+  "players": [
+   {
+    "no": 4,
+    "name": "BABIC Luka",
+    "pos": "SF",
+    "height": "2.02/ 6'8\"",
+    "dob": "29 SEP 1991",
+    "age": 24,
+    "club": "Cedevita Zagreb (CRO), A-1 Liga",
+    "int_games": 45
+   },
+   {
+    "no": 5,
+    "name": "KRUSLIN Filip",
+    "pos": "SG",
+    "height": "1.99/ 6'6\"",
+    "dob": "18 MAR 1989",
+    "age": 27,
+    "club": "Cedevita (CRO), A-1 Liga",
+    "int_games": 28
+   },
+   {
+    "no": 6,
+    "name": "STIPCEVIC Rok",
+    "pos": "PG",
+    "height": "1.86/ 6'1\"",
+    "dob": "20 MAY 1986",
+    "age": 30,
+    "club": "Dinamo Basket Sassari (ITA), Serie A",
+    "int_games": 54
+   },
+   {
+    "no": 7,
+    "name": "SIMON Krunoslav",
+    "pos": "SG",
+    "height": "1.97/ 6'6\"",
+    "dob": "24 JUN 1985",
+    "age": 31,
+    "club": "EA7 Emporio Armani Milano (ITA), Serie A",
+    "int_games": 62
+   },
+   {
+    "no": 8,
+    "name": "HEZONJA Mario",
+    "pos": "SG",
+    "height": "2.03/ 6'8\"",
+    "dob": "25 FEB 1995",
+    "age": 21,
+    "club": "Orlando Magic (USA), NBA",
+    "int_games": 42
+   },
+   {
+    "no": 9,
+    "name": "SARIC Dario",
+    "pos": "PF",
+    "height": "2.07/ 6'9\"",
+    "dob": "8 APR 1994",
+    "age": 22,
+    "club": "Philadelphia 76ers (USA), NBA",
+    "int_games": 87
+   },
+   {
+    "no": 10,
+    "name": "UKIC Roko (C)",
+    "pos": "PG",
+    "height": "1.95/ 6'5\"",
+    "dob": "5 DEC 1984",
+    "age": 31,
+    "club": "Free Agent",
+    "int_games": 190
+   },
+   {
+    "no": 12,
+    "name": "PLANINIC Darko",
+    "pos": "C",
+    "height": "2.11/ 6'11\"",
+    "dob": "22 NOV 1990",
+    "age": 25,
+    "club": "Herbalife Gran Canaria (ESP), ACB",
+    "int_games": 34
+   },
+   {
+    "no": 15,
+    "name": "BILAN Miro",
+    "pos": "C",
+    "height": "2.13/ 7'0\"",
+    "dob": "21 JUL 1989",
+    "age": 27,
+    "club": "Cedevita Zagreb (CRO), A-1 Liga",
+    "int_games": 35
+   },
+   {
+    "no": 33,
+    "name": "SAKIC Zeljko",
+    "pos": "PF",
+    "height": "2.03/ 6'8\"",
+    "dob": "14 APR 1988",
+    "age": 28,
+    "club": "Cibona Zagreb (CRO), A-1 Liga",
+    "int_games": 20
+   },
+   {
+    "no": 35,
+    "name": "ARAPOVIC Marko",
+    "pos": "C",
+    "height": "2.07/ 6'9\"",
+    "dob": "20 JUL 1996",
+    "age": 20,
+    "club": "Cedevita Zagreb (CRO), A-1 Liga",
+    "int_games": 55
+   },
+   {
+    "no": 44,
+    "name": "BOGDANOVIC Bojan",
+    "pos": "SG",
+    "height": "2.00/ 6'7\"",
+    "dob": "18 APR 1989",
+    "age": 27,
+    "club": "Brooklyn Nets (USA), NBA",
+    "int_games": 75
+   }
+  ],
+  "avg": {
+   "height": [
+    "2.02/",
+    "6'8\""
+   ],
+   "age": [
+    "26.1"
+   ],
+   "int": [
+    "60.6"
+   ]
+  },
+  "coach": "PETROVIC Aleksandar"
+ },
+ {
+  "book": "rio2016",
+  "page": 122,
+  "gender": "M",
+  "team": "ESP",
+  "team_name": "Spain",
+  "players": [
+   {
+    "no": 4,
+    "name": "GASOL Pau",
+    "pos": "C",
+    "height": "2.15/ 7'1\"",
+    "dob": "6 JUL 1980",
+    "age": 36,
+    "club": "San Antonio Spurs (USA), NBA",
+    "int_games": 184
+   },
+   {
+    "no": 5,
+    "name": "FERNANDEZ Rudy",
+    "pos": "SF",
+    "height": "1.96/ 6'5\"",
+    "dob": "4 APR 1985",
+    "age": 31,
+    "club": "Real Madrid (ESP), ACB",
+    "int_games": 133
+   },
+   {
+    "no": 6,
+    "name": "RODRIGUEZ Sergio",
+    "pos": "PG",
+    "height": "1.91/ 6'3\"",
+    "dob": "12 JUN 1986",
+    "age": 30,
+    "club": "Philadelphia 76ers (USA), NBA",
+    "int_games": 106
+   },
+   {
+    "no": 7,
+    "name": "NAVARRO Juan-Carlos (C)",
+    "pos": "G",
+    "height": "1.93/ 6'4\"",
+    "dob": "13 JUN 1980",
+    "age": 36,
+    "club": "FC Barcelona Lassa (ESP), ACB",
+    "int_games": 230
+   },
+   {
+    "no": 8,
+    "name": "CALDERON Jose Manuel",
+    "pos": "PG",
+    "height": "1.91/ 6'3\"",
+    "dob": "28 SEP 1981",
+    "age": 34,
+    "club": "LA Lakers (USA), NBA",
+    "int_games": 128
+   },
+   {
+    "no": 9,
+    "name": "REYES Felipe",
+    "pos": "PF",
+    "height": "2.04/ 6'8\"",
+    "dob": "16 MAR 1980",
+    "age": 36,
+    "club": "Real Madrid (ESP), ACB",
+    "int_games": 229
+   },
+   {
+    "no": 10,
+    "name": "CLAVER Victor",
+    "pos": "SF",
+    "height": "2.06/ 6'9\"",
+    "dob": "30 AUG 1988",
+    "age": 27,
+    "club": "FC Barcelona Lassa (ESP), ACB",
+    "int_games": 105
+   },
+   {
+    "no": 14,
+    "name": "HERNANGOMEZ Willy",
+    "pos": "C",
+    "height": "2.10/ 6'11\"",
+    "dob": "27 MAY 1994",
+    "age": 22,
+    "club": "New York Knicks (USA), NBA",
+    "int_games": 24
+   },
+   {
+    "no": 21,
+    "name": "ABRINES Alex",
+    "pos": "SF",
+    "height": "1.98/ 6'6\"",
+    "dob": "1 AUG 1993",
+    "age": 23,
+    "club": "Oklahoma City Thunder (USA), NBA",
+    "int_games": 25
+   },
+   {
+    "no": 23,
+    "name": "LLULL Sergio",
+    "pos": "G",
+    "height": "1.90/ 6'3\"",
+    "dob": "15 NOV 1987",
+    "age": 28,
+    "club": "Real Madrid (ESP), ACB",
+    "int_games": 96
+   },
+   {
+    "no": 44,
+    "name": "MIROTIC Nikola",
+    "pos": "PF",
+    "height": "2.08/ 6'10\"",
+    "dob": "11 FEB 1991",
+    "age": 25,
+    "club": "Chicago Bulls (USA), NBA",
+    "int_games": 27
+   },
+   {
+    "no": 79,
+    "name": "RUBIO Ricky",
+    "pos": "PG",
+    "height": "1.93/ 6'4\"",
+    "dob": "21 OCT 1990",
+    "age": 25,
+    "club": "Minnesota Timberwolves (USA), NBA",
+    "int_games": 102
+   }
+  ],
+  "avg": {
+   "height": [
+    "2.00/",
+    "6'7\""
+   ],
+   "age": [
+    "29.4"
+   ],
+   "int": [
+    "115.8"
+   ]
+  },
+  "coach": "SCARIOLO Sergio (ITA)"
+ },
+ {
+  "book": "rio2016",
+  "page": 123,
+  "gender": "M",
+  "team": "FRA",
+  "team_name": "France",
+  "players": [
+   {
+    "no": 4,
+    "name": "HEURTEL Thomas",
+    "pos": "PG",
+    "height": "1.88/ 6'2\"",
+    "dob": "10 APR 1989",
+    "age": 27,
+    "club": "Anadolu Efes Istanbul (TUR), TBL",
+    "int_games": 41
+   },
+   {
+    "no": 5,
+    "name": "BATUM Nicolas",
+    "pos": "SF",
+    "height": "2.03/ 6'8\"",
+    "dob": "14 DEC 1988",
+    "age": 27,
+    "club": "Charlotte Hornets (USA), NBA",
+    "int_games": 108
+   },
+   {
+    "no": 6,
+    "name": "DIOT Antoine",
+    "pos": "PG",
+    "height": "1.93/ 6'4\"",
+    "dob": "17 JAN 1989",
+    "age": 27,
+    "club": "Valencia (ESP), ACB",
+    "int_games": 102
+   },
+   {
+    "no": 7,
+    "name": "LAUVERGNE Joffrey",
+    "pos": "PF",
+    "height": "2.09/ 6'10\"",
+    "dob": "30 SEP 1991",
+    "age": 24,
+    "club": "Denver Nuggets (USA), NBA",
+    "int_games": 50
+   },
+   {
+    "no": 8,
+    "name": "KAHUDI Charles",
+    "pos": "SF",
+    "height": "1.97/ 6'6\"",
+    "dob": "19 JUL 1986",
+    "age": 30,
+    "club": "ASVEL Lyon-Villeurbanne (FRA), Pro A",
+    "int_games": 70
+   },
+   {
+    "no": 9,
+    "name": "PARKER Tony",
+    "pos": "PG",
+    "height": "1.86/ 6'1\"",
+    "dob": "17 MAY 1982",
+    "age": 34,
+    "club": "San Antonio Spurs (USA), NBA",
+    "int_games": 135
+   },
+   {
+    "no": 11,
+    "name": "PIETRUS Florent",
+    "pos": "PF",
+    "height": "2.01/ 6'7\"",
+    "dob": "19 JAN 1981",
+    "age": 35,
+    "club": "SLUC Nancy (FRA), Pro A",
+    "int_games": 137
+   },
+   {
+    "no": 12,
+    "name": "de COLO Nando",
+    "pos": "G",
+    "height": "1.96/ 6'5\"",
+    "dob": "23 JUN 1987",
+    "age": 29,
+    "club": "CSKA Moscow (RUS), PBL",
+    "int_games": 81
+   },
+   {
+    "no": 13,
+    "name": "DIAW Boris (C)",
+    "pos": "PF",
+    "height": "2.03/ 6'8\"",
+    "dob": "16 APR 1982",
+    "age": 34,
+    "club": "Utah Jazz (USA), NBA",
+    "int_games": 162
+   },
+   {
+    "no": 15,
+    "name": "GELABALE Mickael",
+    "pos": "SF",
+    "height": "2.01/ 6'7\"",
+    "dob": "22 MAY 1983",
+    "age": 33,
+    "club": "Le Mans SB (FRA), Pro A",
+    "int_games": 80
+   },
+   {
+    "no": 16,
+    "name": "GOBERT Rudy",
+    "pos": "C",
+    "height": "2.15/ 7'1\"",
+    "dob": "26 JUN 1992",
+    "age": 24,
+    "club": "Utah Jazz (USA), NBA",
+    "int_games": 45
+   },
+   {
+    "no": 17,
+    "name": "TILLIE Kim",
+    "pos": "C",
+    "height": "2.11/ 6'11\"",
+    "dob": "15 JUL 1988",
+    "age": 28,
+    "club": "Laboral Kutxa Baskonia (ESP), ACB",
+    "int_games": 38
+   }
+  ],
+  "avg": {
+   "height": [
+    "2.00/",
+    "6'7\""
+   ],
+   "age": [
+    "29.3"
+   ],
+   "int": [
+    "87.4"
+   ]
+  },
+  "coach": "COLLET Vincent"
+ },
+ {
+  "book": "rio2016",
+  "page": 124,
+  "gender": "M",
+  "team": "LTU",
+  "team_name": "Lithuania",
+  "players": [
+   {
+    "no": 5,
+    "name": "KALNIETIS Mantas",
+    "pos": "G",
+    "height": "1.94/ 6'4\"",
+    "dob": "6 SEP 1986",
+    "age": 29,
+    "club": "EA7 Armani Milano (ITA), Serie A",
+    "int_games": 97
+   },
+   {
+    "no": 7,
+    "name": "JUSKEVICIUS Adas",
+    "pos": "G",
+    "height": "1.94/ 6'4\"",
+    "dob": "3 JAN 1989",
+    "age": 27,
+    "club": "Free Agent",
+    "int_games": 42
+   },
+   {
+    "no": 8,
+    "name": "MACIULIS Jonas",
+    "pos": "SF",
+    "height": "1.98/ 6'6\"",
+    "dob": "10 FEB 1985",
+    "age": 31,
+    "club": "Real Madrid (ESP), ACB",
+    "int_games": 115
+   },
+   {
+    "no": 10,
+    "name": "SEIBUTIS Renaldas",
+    "pos": "SG",
+    "height": "1.96/ 6'5\"",
+    "dob": "23 JUL 1985",
+    "age": 31,
+    "club": "BC Zalgiris Kaunas (LTU), LKL",
+    "int_games": 60
+   },
+   {
+    "no": 11,
+    "name": "SABONIS Domantas",
+    "pos": "PF",
+    "height": "2.08/ 6'10\"",
+    "dob": "3 MAY 1996",
+    "age": 20,
+    "club": "Oklahoma City Thunder (USA), NBA",
+    "int_games": 45
+   },
+   {
+    "no": 12,
+    "name": "KAVALIAUSKAS Antanas",
+    "pos": "C",
+    "height": "2.08/ 6'10\"",
+    "dob": "19 SEP 1984",
+    "age": 31,
+    "club": "Lietuvos Rytas Vilnius (LTU), LKL",
+    "int_games": 23
+   },
+   {
+    "no": 13,
+    "name": "JANKUNAS Paulius",
+    "pos": "PF",
+    "height": "2.05/ 6'9\"",
+    "dob": "29 APR 1984",
+    "age": 32,
+    "club": "BC Zalgiris Kaunas (LTU), LKL",
+    "int_games": 117
+   },
+   {
+    "no": 15,
+    "name": "JAVTOKAS Robertas (C)",
+    "pos": "C",
+    "height": "2.10/ 6'11\"",
+    "dob": "20 MAR 1980",
+    "age": 36,
+    "club": "BC Zalgiris Kaunas (LTU), LKL",
+    "int_games": 119
+   },
+   {
+    "no": 17,
+    "name": "VALANCIUNAS Jonas",
+    "pos": "C",
+    "height": "2.11/ 6'11\"",
+    "dob": "6 MAY 1992",
+    "age": 24,
+    "club": "Toronto Raptors (CAN), NBA",
+    "int_games": 93
+   },
+   {
+    "no": 19,
+    "name": "KUZMINSKAS Mindaugas",
+    "pos": "SF",
+    "height": "2.04/ 6'8\"",
+    "dob": "19 OCT 1989",
+    "age": 26,
+    "club": "New York Knicks (USA), NBA",
+    "int_games": 46
+   },
+   {
+    "no": 40,
+    "name": "GRIGONIS Marius",
+    "pos": "SF",
+    "height": "1.98/ 6'6\"",
+    "dob": "26 APR 1994",
+    "age": 22,
+    "club": "Iberostar Tenerife (ESP), ACB",
+    "int_games": 46
+   },
+   {
+    "no": 93,
+    "name": "KARINIAUSKAS Vaidas",
+    "pos": "PG",
+    "height": "1.97/ 6'6\"",
+    "dob": "16 NOV 1993",
+    "age": 22,
+    "club": "Free Agent",
+    "int_games": 19
+   }
+  ],
+  "avg": {
+   "height": [
+    "2.02/",
+    "6'8\""
+   ],
+   "age": [
+    "27.6"
+   ],
+   "int": [
+    "68.5"
+   ]
+  },
+  "coach": "KAZLAUSKAS Jonas"
+ },
+ {
+  "book": "rio2016",
+  "page": 125,
+  "gender": "M",
+  "team": "NGR",
+  "team_name": "Nigeria",
+  "players": [
+   {
+    "no": 4,
+    "name": "UZOH Ben",
+    "pos": "PG",
+    "height": "1.91/ 6'3\"",
+    "dob": "18 MAR 1988",
+    "age": 28,
+    "club": "Canton Charge (USA), NBA D-League",
+    "int_games": 14
+   },
+   {
+    "no": 5,
+    "name": "UMEH Michael",
+    "pos": "PG",
+    "height": "1.87/ 6'2\"",
+    "dob": "18 SEP 1984",
+    "age": 31,
+    "club": "Ironi Nahariya (ISR), Winner League",
+    "int_games": 31
+   },
+   {
+    "no": 6,
+    "name": "DIOGU Ikechukwu (C)",
+    "pos": "PF",
+    "height": "2.04/ 6'8\"",
+    "dob": "11 SEP 1983",
+    "age": 32,
+    "club": "Guangdong Southern Tigers (CHN), CBA",
+    "int_games": 24
+   },
+   {
+    "no": 7,
+    "name": "ERE Ebi",
+    "pos": "SG",
+    "height": "1.96/ 6'5\"",
+    "dob": "3 AUG 1981",
+    "age": 35,
+    "club": "Capitanes De Arecibo (PUR), BSN",
+    "int_games": 15
+   },
+   {
+    "no": 8,
+    "name": "AKOGNON Josh",
+    "pos": "PG",
+    "height": "1.89/ 6'2\"",
+    "dob": "10 FEB 1986",
+    "age": 30,
+    "club": "Banco Di Sardegna (ITA), Serie A",
+    "int_games": 15
+   },
+   {
+    "no": 9,
+    "name": "OGUCHI Chamberlain",
+    "pos": "SG",
+    "height": "1.98/ 6'6\"",
+    "dob": "28 APR 1986",
+    "age": 30,
+    "club": "",
+    "int_games": 54
+   },
+   {
+    "no": 10,
+    "name": "OKOYE Stan",
+    "pos": "",
+    "height": "1.98/ 6'6\"",
+    "dob": "10 APR 1991",
+    "age": 25,
+    "club": "Lighthouse Conad Trapani (ITA), Serie A2",
+    "int_games": 14
+   },
+   {
+    "no": 11,
+    "name": "OGIDE Andy",
+    "pos": "F",
+    "height": "2.04/ 6'8\"",
+    "dob": "1 OCT 1987",
+    "age": 28,
+    "club": "Hapoel Migdal Haemek (ISR), National League",
+    "int_games": 14
+   },
+   {
+    "no": 12,
+    "name": "GBINIJE Michael",
+    "pos": "G",
+    "height": "2.01/ 6'7\"",
+    "dob": "5 JUN 1992",
+    "age": 24,
+    "club": "Detroit Pistons (USA), NBA",
+    "int_games": 7
+   },
+   {
+    "no": 13,
+    "name": "LAWAL Shane",
+    "pos": "PF",
+    "height": "2.08/ 6'10\"",
+    "dob": "8 OCT 1986",
+    "age": 29,
+    "club": "FC Barcelona Lassa (ESP), ACB",
+    "int_games": 7
+   },
+   {
+    "no": 14,
+    "name": "AMINU Alade",
+    "pos": "PF",
+    "height": "2.10/ 6'11\"",
+    "dob": "14 SEP 1987",
+    "age": 28,
+    "club": "Hapoel Eilat (ISR), Winner League",
+    "int_games": 24
+   },
+   {
+    "no": 15,
+    "name": "IBEKWE Ekene",
+    "pos": "PF",
+    "height": "2.10/ 6'11\"",
+    "dob": "19 JUL 1985",
+    "age": 31,
+    "club": "Sagesse - Al Hekmeh Beirut (LIB), LBL (Black)",
+    "int_games": 24
+   }
+  ],
+  "avg": {
+   "height": [
+    "2.00/",
+    "6'7\""
+   ],
+   "age": [
+    "29.3"
+   ],
+   "int": [
+    "20.3"
+   ]
+  },
+  "coach": "VOIGT William Bryant (USA)"
+ },
+ {
+  "book": "rio2016",
+  "page": 126,
+  "gender": "M",
+  "team": "SRB",
+  "team_name": "Serbia",
+  "players": [
+   {
+    "no": 4,
+    "name": "TEODOSIC Milos (C)",
+    "pos": "G",
+    "height": "1.95/ 6'5\"",
+    "dob": "19 MAR 1987",
+    "age": 29,
+    "club": "CSKA Moscow (RUS), PBL",
+    "int_games": 102
+   },
+   {
+    "no": 5,
+    "name": "SIMONOVIC Marko",
+    "pos": "F",
+    "height": "2.03/ 6'8\"",
+    "dob": "30 MAY 1986",
+    "age": 30,
+    "club": "Crvena Zvezda Telekom (SRB), ABA liga",
+    "int_games": 27
+   },
+   {
+    "no": 7,
+    "name": "BOGDANOVIC Bogdan",
+    "pos": "SG",
+    "height": "1.97/ 6'6\"",
+    "dob": "18 AUG 1992",
+    "age": 23,
+    "club": "Fenerbahce (TUR), TBL",
+    "int_games": 60
+   },
+   {
+    "no": 9,
+    "name": "MARKOVIC Stefan",
+    "pos": "PG",
+    "height": "1.99/ 6'6\"",
+    "dob": "25 APR 1988",
+    "age": 28,
+    "club": "Unicaja Malaga (ESP), ACB",
+    "int_games": 105
+   },
+   {
+    "no": 10,
+    "name": "KALINIC Nikola",
+    "pos": "F",
+    "height": "2.02/ 6'8\"",
+    "dob": "8 NOV 1991",
+    "age": 24,
+    "club": "Fenerbahce (TUR), TBL",
+    "int_games": 42
+   },
+   {
+    "no": 11,
+    "name": "NEDOVIC Nemanja",
+    "pos": "G",
+    "height": "1.91/ 6'3\"",
+    "dob": "16 JUN 1991",
+    "age": 25,
+    "club": "Unicaja Malaga (ESP), ACB",
+    "int_games": 57
+   },
+   {
+    "no": 12,
+    "name": "BIRCEVIC Stefan",
+    "pos": "PF",
+    "height": "2.10/ 6'11\"",
+    "dob": "13 DEC 1989",
+    "age": 26,
+    "club": "Partizan NIS (SRB), ABA liga",
+    "int_games": 21
+   },
+   {
+    "no": 13,
+    "name": "RADULJICA Miroslav",
+    "pos": "C",
+    "height": "2.13/ 7'0\"",
+    "dob": "5 JAN 1988",
+    "age": 28,
+    "club": "EA7 Emporio Armani Milano (ITA), Serie A",
+    "int_games": 72
+   },
+   {
+    "no": 14,
+    "name": "JOKIC Nikola",
+    "pos": "PF",
+    "height": "2.09/ 6'10\"",
+    "dob": "19 FEB 1995",
+    "age": 21,
+    "club": "Denver Nuggets (USA), NBA",
+    "int_games": 13
+   },
+   {
+    "no": 15,
+    "name": "STIMAC Vladimir",
+    "pos": "C",
+    "height": "2.11/ 6'11\"",
+    "dob": "25 AUG 1987",
+    "age": 28,
+    "club": "Crvena Zvezda Telekom (SRB), ABA liga",
+    "int_games": 49
+   },
+   {
+    "no": 24,
+    "name": "JOVIC Stefan",
+    "pos": "G",
+    "height": "1.96/ 6'5\"",
+    "dob": "3 NOV 1990",
+    "age": 25,
+    "club": "Crvena Zvezda Telekom (SRB), ABA liga",
+    "int_games": 13
+   },
+   {
+    "no": 25,
+    "name": "MACVAN Milan",
+    "pos": "PF",
+    "height": "2.05/ 6'9\"",
+    "dob": "16 NOV 1989",
+    "age": 26,
+    "club": "EA7 Emporio Armani Milano (ITA), Serie A",
+    "int_games": 85
+   }
+  ],
+  "avg": {
+   "height": [
+    "2.03/",
+    "6'8\""
+   ],
+   "age": [
+    "26.1"
+   ],
+   "int": [
+    "53.8"
+   ]
+  },
+  "coach": "DJORDJEVIC Sasha"
+ },
+ {
+  "book": "rio2016",
+  "page": 127,
+  "gender": "M",
+  "team": "USA",
+  "team_name": "United States of America",
+  "players": [
+   {
+    "no": 4,
+    "name": "BUTLER Jimmy",
+    "pos": "F",
+    "height": "2.01/ 6'7\"",
+    "dob": "14 SEP 1989",
+    "age": 26,
+    "club": "Chicago Bulls (USA), NBA",
+    "int_games": 0
+   },
+   {
+    "no": 5,
+    "name": "DURANT Kevin",
+    "pos": "G",
+    "height": "2.05/ 6'9\"",
+    "dob": "29 SEP 1988",
+    "age": 27,
+    "club": "Golden State Warriors (USA), NBA",
+    "int_games": 17
+   },
+   {
+    "no": 6,
+    "name": "JORDAN DeAndre",
+    "pos": "C",
+    "height": "2.11/ 6'11\"",
+    "dob": "21 JUL 1988",
+    "age": 28,
+    "club": "Los Angeles Clippers (USA), NBA",
+    "int_games": 9
+   },
+   {
+    "no": 7,
+    "name": "LOWRY Kyle",
+    "pos": "G",
+    "height": "1.83/ 6'0\"",
+    "dob": "25 MAR 1986",
+    "age": 30,
+    "club": "Toronto Raptors (CAN), NBA",
+    "int_games": 0
+   },
+   {
+    "no": 8,
+    "name": "BARNES Harrison",
+    "pos": "F",
+    "height": "2.03/ 6'8\"",
+    "dob": "30 MAY 1992",
+    "age": 24,
+    "club": "Dallas Mavericks (USA), NBA",
+    "int_games": 0
+   },
+   {
+    "no": 9,
+    "name": "DEROZAN Demar",
+    "pos": "G",
+    "height": "2.01/ 6'7\"",
+    "dob": "7 AUG 1989",
+    "age": 26,
+    "club": "Toronto Raptors (CAN), NBA",
+    "int_games": 9
+   },
+   {
+    "no": 10,
+    "name": "IRVING Kyrie",
+    "pos": "G",
+    "height": "1.90/ 6'3\"",
+    "dob": "23 MAR 1992",
+    "age": 24,
+    "club": "Cleveland Cavaliers (USA), NBA",
+    "int_games": 14
+   },
+   {
+    "no": 11,
+    "name": "THOMPSON Klay",
+    "pos": "G",
+    "height": "2.00/ 6'7\"",
+    "dob": "8 FEB 1990",
+    "age": 26,
+    "club": "Golden State Warriors (USA), NBA",
+    "int_games": 18
+   },
+   {
+    "no": 12,
+    "name": "COUSINS DeMarcus",
+    "pos": "C",
+    "height": "2.10/ 6'11\"",
+    "dob": "13 AUG 1990",
+    "age": 25,
+    "club": "Sacramento Kings (USA), NBA",
+    "int_games": 9
+   },
+   {
+    "no": 13,
+    "name": "GEORGE Paul",
+    "pos": "G",
+    "height": "2.03/ 6'8\"",
+    "dob": "2 MAY 1990",
+    "age": 26,
+    "club": "Indiana Pacers (USA), NBA",
+    "int_games": 0
+   },
+   {
+    "no": 14,
+    "name": "GREEN Draymond",
+    "pos": "F",
+    "height": "2.00/ 6'7\"",
+    "dob": "4 MAR 1990",
+    "age": 26,
+    "club": "Golden State Warriors (USA), NBA",
+    "int_games": 0
+   },
+   {
+    "no": 15,
+    "name": "ANTHONY Carmelo",
+    "pos": "F",
+    "height": "2.03/ 6'8\"",
+    "dob": "29 MAY 1984",
+    "age": 32,
+    "club": "New York Knicks (USA), NBA",
+    "int_games": 43
+   }
+  ],
+  "avg": {
+   "height": [
+    "2.01/",
+    "6'7\""
+   ],
+   "age": [
+    "26.7"
+   ],
+   "int": [
+    "9.9"
+   ]
+  },
+  "coach": "KRZYZEWSKI Mike"
+ },
+ {
+  "book": "rio2016",
+  "page": 128,
+  "gender": "M",
+  "team": "VEN",
+  "team_name": "Venezuela",
+  "players": [
+   {
+    "no": 0,
+    "name": "ECHENIQUE Gregory",
+    "pos": "C",
+    "height": "2.06/ 6'9\"",
+    "dob": "23 NOV 1990",
+    "age": 25,
+    "club": "Guaros de Lara (VEN), LPB",
+    "int_games": 42
+   },
+   {
+    "no": 2,
+    "name": "LEWIS Dwight",
+    "pos": "SF",
+    "height": "1.98/ 6'6\"",
+    "dob": "7 OCT 1987",
+    "age": 28,
+    "club": "Trotamundos De Carabobo (VEN), LPB",
+    "int_games": 30
+   },
+   {
+    "no": 4,
+    "name": "MARRIAGA Miguel",
+    "pos": "C",
+    "height": "2.06/ 6'9\"",
+    "dob": "6 JUN 1984",
+    "age": 32,
+    "club": "Marinos De Anzoategui (VEN), LPB",
+    "int_games": 84
+   },
+   {
+    "no": 5,
+    "name": "VARGAS Gregory",
+    "pos": "PG",
+    "height": "1.82/ 6'0\"",
+    "dob": "18 FEB 1986",
+    "age": 30,
+    "club": "SLUC Nancy (FRA), Pro A",
+    "int_games": 45
+   },
+   {
+    "no": 6,
+    "name": "COX John",
+    "pos": "SG",
+    "height": "1.96/ 6'5\"",
+    "dob": "6 JUL 1981",
+    "age": 35,
+    "club": "Bucaneros De La Guaira (VEN), LPB",
+    "int_games": 16
+   },
+   {
+    "no": 8,
+    "name": "CUBILLAN David",
+    "pos": "PG",
+    "height": "1.83/ 6'0\"",
+    "dob": "27 JUL 1987",
+    "age": 29,
+    "club": "Trotamundos De Carabobo (VEN), LPB",
+    "int_games": 54
+   },
+   {
+    "no": 10,
+    "name": "VARGAS Jose (C)",
+    "pos": "SG",
+    "height": "1.96/ 6'5\"",
+    "dob": "23 JAN 1982",
+    "age": 34,
+    "club": "Marinos De Anzoategui (VEN), LPB",
+    "int_games": 69
+   },
+   {
+    "no": 14,
+    "name": "RUIZ Miguel",
+    "pos": "PF",
+    "height": "2.02/ 6'8\"",
+    "dob": "20 DEC 1990",
+    "age": 25,
+    "club": "Trotamundos De Carabobo (VEN), LPB",
+    "int_games": 25
+   },
+   {
+    "no": 15,
+    "name": "GRATEROL Windi",
+    "pos": "PF",
+    "height": "2.05/ 6'9\"",
+    "dob": "10 SEP 1986",
+    "age": 29,
+    "club": "Guaros de Lara (VEN), LPB",
+    "int_games": 47
+   },
+   {
+    "no": 19,
+    "name": "GUILLENT Heissler",
+    "pos": "PG",
+    "height": "1.83/ 6'0\"",
+    "dob": "17 DEC 1986",
+    "age": 29,
+    "club": "Guaros de Lara (VEN), LPB",
+    "int_games": 38
+   },
+   {
+    "no": 23,
+    "name": "PEREZ Anthony",
+    "pos": "SF",
+    "height": "2.05/ 6'9\"",
+    "dob": "29 SEP 1993",
+    "age": 22,
+    "club": "University Of Mississippi (USA), NCAA",
+    "int_games": 21
+   },
+   {
+    "no": 43,
+    "name": "COLMENARES Nestor",
+    "pos": "PF",
+    "height": "2.03/ 6'8\"",
+    "dob": "5 SEP 1987",
+    "age": 28,
+    "club": "Guaros de Lara (VEN), LPB",
+    "int_games": 43
+   }
+  ],
+  "avg": {
+   "height": [
+    "1.97/",
+    "6'6\""
+   ],
+   "age": [
+    "28.8"
+   ],
+   "int": [
+    "42.8"
+   ]
+  },
+  "coach": "GARCIA Nestor Rafael (ARG)"
+ }
+]

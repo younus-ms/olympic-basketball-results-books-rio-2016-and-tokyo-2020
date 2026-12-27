@@ -1,0 +1,44 @@
+{
+ "screens": {
+  "ar:overview": 1478,
+  "ar:series": 3914,
+  "ar:comparison": 729,
+  "ar:simulation": 1414,
+  "ar:analyses": 58896,
+  "ar:sources": 3756,
+  "ar:overview:details": 22,
+  "ar:series:details": 22,
+  "ar:comparison:details": 22,
+  "ar:simulation:details": 22,
+  "ar:analyses:details": 22,
+  "ar:sources:details": 22,
+  "en:overview": 1573,
+  "en:series": 4163,
+  "en:comparison": 762,
+  "en:simulation": 1661,
+  "en:analyses": 63054,
+  "en:sources": 4369,
+  "en:overview:details": 22,
+  "en:series:details": 22,
+  "en:comparison:details": 22,
+  "en:simulation:details": 22,
+  "en:analyses:details": 22,
+  "en:sources:details": 22
+ },
+ "analyses": {
+  "ar": {
+   "all": 147,
+   "afterSection": 4,
+   "sections": 11
+  },
+  "en": {
+   "all": 147,
+   "afterSection": 4,
+   "sections": 11
+  }
+ },
+ "controls": 54,
+ "clicks": 26,
+ "errors": [],
+ "networkRequests": 0
+}
